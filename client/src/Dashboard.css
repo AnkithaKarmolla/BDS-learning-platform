@@ -1,0 +1,62 @@
+.dashboard-container{
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+background:#f4f8ff;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+.dashboard-card{
+width:600px;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0px 8px 25px rgba(0,0,0,0.15);
+}
+
+.header{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:20px;
+}
+
+.logo-img{
+width:60px;
+height:60px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.header h2{
+color:#2b6cb0;
+}
+
+.content p{
+margin-bottom:10px;
+text-align:justify;
+line-height:1.6;
+}
+
+.year-selection{
+text-align:center;
+margin-top:20px;
+}
+
+.year-selection button{
+display:block;
+width:200px;
+margin:10px auto;
+padding:10px;
+border:none;
+background:#2b6cb0;
+color:white;
+border-radius:6px;
+cursor:pointer;
+font-size:15px;
+}
+
+.year-selection button:hover{
+background:#1a4c8b;
+}
